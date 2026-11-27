@@ -19,6 +19,7 @@
 
 # production
 /build
+/public/uploads/
 
 # misc
 .DS_Store
@@ -39,3 +40,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+.env*
+node_modules
+.next
